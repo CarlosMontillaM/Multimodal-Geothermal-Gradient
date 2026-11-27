@@ -45,10 +45,7 @@ Weights are capped before being normalized to unit mean. The notebook uses $\alp
 
 ```text
 Geothermal-Gradient-Multimodal/
-├── Data/                           # Data files
-├── Images/
-│   └── LANDSAT_GEOTIFF/
-│       └── LANDSAT_GEOTIFF/        # Landsat GeoTIFF imagery
+├── Optuna/                         # Tunning with Optuna
 ├── Weighted_model.ipynb            # Main training and evaluation notebook
 ├── lithology_categories.csv        # Lithological category information
 ├── .gitattributes                  # Git LFS configuration for raster files
