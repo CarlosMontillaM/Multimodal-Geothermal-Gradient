@@ -45,7 +45,10 @@ Weights are capped before being normalized to unit mean. The notebook uses $\alp
 
 ```text
 Geothermal-Gradient-Multimodal/
-├── Optuna/                         # Tunning with Optuna
+├── Optuna/                         # Tuning with Optuna
+│   ├── Step_1_tune_hyperparameters.py     # Optuna objective and search space script
+│   ├── Step_2_tune_regularization.py      # With best hyperparameters found during tuning, search the best regularization
+│   └── Step_3_tune_alpha.py               # With best hyperparameters and regularization, search the best alpha
 ├── Weighted_model.ipynb            # Main training and evaluation notebook
 ├── lithology_categories.csv        # Lithological category information
 ├── .gitattributes                  # Git LFS configuration for raster files
