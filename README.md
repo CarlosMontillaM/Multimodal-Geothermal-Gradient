@@ -71,7 +71,7 @@ The following values correspond to the executed experiment stored in `Weighted_m
 | Partition | RMSE (°C/km) | MAE (°C/km) | R² |
 | --- | ---: | ---: | ---: |
 | Training | 3.4157 | 2.2967 | 0.5694 |
-| Validation | 3.8201 | 2.5119 | 0.4224 |
-| Test | 3.9060 | 2.6080 | 0.4607 |
+| Validation | 3.8201 | 2.5119 | 0.4225 |
+| Test | 3.9060 | 2.6080 | 0.4606 |
 
 All metrics are evaluated without sample weighting and are calculated from predictions converted back to the original target units. The test set is held out from model optimization and checkpoint selection. These results characterize performance on the retained split; independent spatial validation is needed to assess geographic transferability.
